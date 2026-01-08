@@ -1,0 +1,14 @@
+grade1 = float(input("Enter first grade: "))
+grade2 = float(input("Enter second grade: "))
+grade3 = float(input("Enter third grade: "))
+
+average = (grade1 + grade2 + grade3) / 3
+
+print("Average Grade:", average)
+
+if average >= 90:
+    print("Result: Excellent")
+elif average >= 75:
+    print("Result: Passed")
+else:
+    print("Result: Failed")
